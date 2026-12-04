@@ -1,26 +1,26 @@
 language,type,aliases_count,extensions_count,filenames_count
 Shell,programming,5,16,41
-Text,prose,2,5,26
-Ignore List,data,3,1,24
+Ignore List,data,3,1,31
+Text,prose,5,5,26
 Ruby,programming,5,22,23
-JSON,data,4,22,20
+JSON,data,4,22,21
 JSON with Comments,data,1,19,15
 Dotenv,data,0,1,14
 Makefile,programming,3,6,14
-Emacs Lisp,programming,4,3,11
-INI,data,2,17,10
-XML,data,3,112,10
+INI,data,2,17,12
+Emacs Lisp,programming,5,4,11
+XML,data,3,113,10
 YAML,data,1,10,10
 TOML,data,0,2,9
 Checksums,data,5,12,8
-Starlark,programming,2,2,8
+Starlark,programming,2,3,8
 Vim script,programming,4,4,8
+Option List,data,2,0,7
 dircolors,data,0,1,6
 Just,programming,1,1,6
 Perl,programming,1,10,6
 SSH Config,data,4,0,6
-Option List,data,2,0,5
-Python,programming,4,17,5
+Python,programming,4,18,5
 Roff,markup,8,28,5
 SELinux Policy,data,2,1,5
 Erlang,programming,0,8,4
@@ -30,7 +30,9 @@ Pip Requirements,data,0,0,4
 R,programming,2,4,4
 X Font Directory Index,data,0,0,4
 ApacheConf,data,2,2,3
+Dune,programming,0,0,3
 Hosts File,data,1,0,3
+MoonBit,programming,0,1,3
 XCompose,data,0,0,3
 Ant Build System,data,0,0,2
 Batchfile,programming,4,2,2
@@ -53,6 +55,7 @@ Quake,programming,0,0,2
 Readline Config,data,2,0,2
 Tcl,programming,2,6,2
 Alpine Abuild,programming,2,0,1
+Artistic Style Configuration,data,2,0,1
 BIRD2,data,2,0,1
 Caddyfile,data,1,1,1
 Clojure,programming,0,10,1
@@ -62,10 +65,10 @@ CODEOWNERS,data,0,0,1
 CoffeeScript,programming,2,6,1
 crontab,data,2,0,1
 Cylc,data,0,1,1
-Dune,programming,0,0,1
 Earthly,programming,1,0,1
 EditorConfig,data,1,1,1
 Elixir,programming,0,2,1
+env-spec,data,0,0,1
 Fancy,programming,0,2,1
 Gemfile.lock,data,0,0,1
 Git Attributes,data,1,0,1
@@ -77,6 +80,7 @@ Go Workspace,data,2,0,1
 Godot Resource,data,0,4,1
 Groovy,programming,0,4,1
 HAProxy,data,0,1,1
+Indent Profile,data,1,0,1
 Isabelle ROOT,programming,0,0,1
 JAR Manifest,data,0,0,1
 JavaScript,programming,2,25,1
@@ -137,6 +141,8 @@ APL,programming,0,2,0
 Apollo Guidance Computer,programming,0,1,0
 AppleScript,programming,2,2,0
 Arc,programming,0,1,0
+ArkTS,programming,0,1,0
+ARM Assembly,programming,1,1,0
 AsciiDoc,prose,0,3,0
 ASL,programming,0,2,0
 ASN.1,data,0,2,0
@@ -149,6 +155,7 @@ ATS,programming,1,3,0
 Augeas,programming,0,1,0
 AutoHotkey,programming,1,4,0
 AutoIt,programming,3,1,0
+AviSynth,programming,4,2,0
 Avro IDL,data,0,1,0
 Awk,programming,0,5,0
 B,programming,0,1,0
@@ -157,9 +164,11 @@ B4X,programming,1,1,0
 Ballerina,programming,0,1,0
 BAML,programming,0,1,0
 BASIC,programming,0,1,0
+BBC BASIC,programming,1,1,0
 BBCode,markup,0,1,0
 Beef,programming,0,1,0
 Befunge,programming,0,2,0
+Bend,programming,1,1,0
 Berry,programming,1,1,0
 BibTeX,markup,0,2,0
 BibTeX Style,programming,0,1,0
@@ -196,6 +205,7 @@ CAP CDS,programming,1,1,0
 Cap'n Proto,programming,0,1,0
 Carbon,programming,0,1,0
 CartoCSS,programming,1,1,0
+Cedar,programming,0,1,0
 Ceylon,programming,0,1,0
 Chapel,programming,1,1,0
 Charity,programming,0,1,0
@@ -209,6 +219,7 @@ Classic ASP,programming,1,1,0
 Clean,programming,0,2,0
 Click,programming,0,1,0
 CLIPS,programming,0,1,0
+CLLE,programming,2,2,0
 Closure Templates,markup,1,1,0
 Clue,programming,0,1,0
 COBOL,programming,0,5,0
@@ -218,6 +229,7 @@ ColdFusion CFC,programming,1,1,0
 COLLADA,data,0,1,0
 Common Lisp,programming,1,8,0
 Common Workflow Language,programming,1,1,0
+Compact,programming,0,1,0
 Component Pascal,programming,0,2,0
 CoNLL-U,data,2,2,0
 Cooklang,markup,0,1,0
@@ -247,10 +259,13 @@ Dafny,programming,0,1,0
 Darcs Patch,data,1,2,0
 Dart,programming,0,1,0
 Daslang,programming,0,1,0
+DataFlex,programming,0,1,0
 DataWeave,programming,0,1,0
+DAX,programming,1,1,0
 Debian Package Control File,data,0,1,0
 DenizenScript,programming,0,1,0
 desktop,data,0,2,0
+Device Modeling Language,programming,1,1,0
 Dhall,programming,0,1,0
 Diff,data,1,2,0
 DIGITAL Command Language,programming,1,1,0
@@ -264,6 +279,7 @@ E,programming,0,1,0
 E-mail,data,4,2,0
 Eagle,data,0,2,0
 Easybuild,data,0,1,0
+EasyCrypt,programming,0,1,0
 EBNF,data,0,1,0
 eC,programming,0,2,0
 Ecere Projects,data,0,1,0
@@ -299,7 +315,7 @@ FLUX,programming,0,2,0
 Formatted,data,0,2,0
 Forth,programming,0,8,0
 Fortran,programming,0,4,0
-Fortran Free Form,programming,0,4,0
+Fortran Free Form,programming,1,4,0
 FPP,programming,0,2,0
 FreeBASIC,programming,1,2,0
 FreeMarker,programming,1,2,0
@@ -335,6 +351,7 @@ Gno,programming,1,1,0
 Gnuplot,programming,0,6,0
 Go,programming,1,1,0
 Golo,programming,0,1,0
+Goose,programming,0,1,0
 Gosu,programming,0,4,0
 Grace,programming,0,1,0
 Gradle,data,0,1,0
@@ -355,6 +372,7 @@ Haxe,programming,0,2,0
 HCL,programming,3,6,0
 HIP,programming,0,1,0
 HiveQL,programming,0,2,0
+HLASM,programming,0,1,0
 HLSL,programming,0,5,0
 HolyC,programming,0,1,0
 hoon,programming,0,1,0
@@ -372,6 +390,7 @@ HyPhy,programming,0,1,0
 iCalendar,data,1,2,0
 IDL,programming,0,2,0
 Idris,programming,0,2,0
+IFC,data,0,1,0
 IGOR Pro,programming,2,1,0
 IL Assembly,programming,2,1,0
 ImageJ Macro,programming,1,1,0
@@ -414,6 +433,7 @@ Julia REPL,programming,0,0,0
 Kaitai Struct,programming,1,1,0
 KDL,data,0,1,0
 KerboScript,programming,0,1,0
+KerML,programming,0,1,0
 KFramework,programming,0,1,0
 KiCad Legacy Layout,data,0,1,0
 KiCad Schematic,data,1,3,0
@@ -448,20 +468,24 @@ Literate CoffeeScript,programming,1,2,0
 Literate Haskell,programming,2,1,0
 LiveCode Script,programming,0,1,0
 LLVM,programming,0,1,0
+LLVM TableGen,programming,1,1,0
 Lobster,programming,0,1,0
 Logos,programming,0,3,0
 Logtalk,programming,0,2,0
 LOLCODE,programming,0,1,0
 LookML,programming,0,2,0
 LoomScript,programming,0,1,0
+lsFusion,programming,1,1,0
 LSL,programming,0,2,0
 LTspice Symbol,data,0,1,0
 Luau,programming,0,1,0
+Lumerical Script,programming,0,1,0
 M,programming,1,2,0
 M3U,data,2,2,0
 M4,programming,0,2,0
 Macaulay2,programming,1,1,0
 Mako,programming,0,2,0
+Maple,programming,1,2,0
 Marko,markup,1,1,0
 Mask,markup,0,1,0
 Mathematical Programming System,programming,0,1,0
@@ -473,7 +497,9 @@ mdsvex,markup,0,1,0
 MDX,markup,0,1,0
 Mercury,programming,0,2,0
 Mermaid,markup,1,2,0
+METAFONT,programming,0,1,0
 Metal,programming,0,1,0
+MetaPost,programming,0,1,0
 MeTTa,programming,0,1,0
 Microsoft Developer Studio Project,data,0,1,0
 Microsoft Visual Studio Solution,data,0,1,0
@@ -493,7 +519,6 @@ Mojo,programming,0,1,0
 Monkey,programming,0,2,0
 Monkey C,programming,0,1,0
 Moocode,programming,0,1,0
-MoonBit,programming,0,1,0
 MoonScript,programming,0,1,0
 Motoko,programming,0,1,0
 Motorola 68K Assembly,programming,1,5,0
@@ -583,6 +608,7 @@ PigLatin,programming,0,1,0
 Pike,programming,0,2,0
 pkg-config,data,1,2,0
 Pkl,programming,0,1,0
+PL/I,programming,2,2,0
 PlantUML,data,0,3,0
 PLpgSQL,programming,0,2,0
 PLSQL,programming,0,16,0
@@ -595,7 +621,7 @@ Portugol,programming,0,1,0
 PostCSS,markup,0,2,0
 PostScript,markup,1,4,0
 POV-Ray SDL,programming,2,2,0
-Power Query,programming,1,1,0
+Power Query,programming,3,1,0
 PowerBuilder,programming,0,4,0
 PowerShell,programming,2,3,0
 Praat,programming,0,1,0
@@ -670,7 +696,7 @@ Sail,programming,0,1,0
 Salt,programming,2,1,0
 SAS,programming,0,1,0
 Sass,markup,0,1,0
-Scala,programming,0,4,0
+Scala,programming,0,5,0
 Scaml,markup,0,1,0
 Scenic,programming,0,1,0
 Scheme,programming,0,6,0
@@ -682,8 +708,11 @@ ShaderLab,programming,0,1,0
 ShellSession,programming,2,1,0
 Shen,programming,0,1,0
 Sieve,programming,0,1,0
+Silverstripe Templates,markup,0,1,0
 Simple File Verification,data,1,1,0
 SIP,programming,0,1,0
+Skip,programming,0,1,0
+Skript,programming,0,1,0
 Slang,programming,0,1,0
 Slash,programming,0,1,0
 Slice,programming,0,1,0
@@ -709,6 +738,7 @@ Stan,programming,0,1,0
 Standard ML,programming,1,4,0
 STAR,data,0,1,0
 Stata,programming,0,7,0
+STEP,data,2,2,0
 STL,data,2,1,0
 STON,data,0,1,0
 StringTemplate,markup,0,1,0
@@ -724,6 +754,7 @@ Sway,programming,0,1,0
 Sweave,prose,0,1,0
 Swift,programming,0,1,0
 SWIG,programming,0,3,0
+SysML,programming,2,1,0
 SystemVerilog,programming,0,3,0
 Tact,programming,0,1,0
 Talon,programming,0,1,0
@@ -745,9 +776,10 @@ TLA,programming,0,1,0
 TMDL,data,1,1,0
 Toit,programming,0,1,0
 Tolk,programming,0,1,0
-Tree-sitter Query,programming,1,1,0
+Tree-sitter Query,data,1,1,0
 TSPLIB data,data,2,1,0
 TSQL,programming,0,1,0
+TSRX,programming,0,1,0
 TSV,data,1,2,0
 TSX,programming,1,1,0
 Turing,programming,0,2,0
@@ -759,8 +791,9 @@ TypeScript,programming,1,3,0
 TypeSpec,programming,1,1,0
 Typst,programming,1,1,0
 ucode,programming,0,1,0
+Uiua,programming,0,1,0
 Unified Parallel C,programming,0,1,0
-Unity3D Asset,data,0,7,0
+Unity3D Asset,data,0,8,0
 Unix Assembly,programming,3,2,0
 Uno,programming,0,1,0
 UnrealScript,programming,0,1,0
@@ -777,10 +810,12 @@ Velocity Template Language,markup,2,1,0
 Vento,markup,0,1,0
 Verilog,programming,0,2,0
 Verse,programming,0,1,0
+Veryl,programming,0,1,0
 Vespa Schema Definition,data,1,1,0
 VHDL,programming,0,8,0
 Vim Help File,prose,2,1,0
 Vim Snippet,markup,4,3,0
+Vim9 Script,programming,2,2,0
 Visual Basic .NET,programming,4,2,0
 Visual Basic 6.0,programming,5,5,0
 Volt,programming,0,1,0
@@ -794,6 +829,7 @@ WebAssembly,programming,2,2,0
 WebAssembly Interface Type,data,1,1,0
 WebIDL,programming,0,1,0
 WebVTT,data,1,1,0
+WESL,programming,0,1,0
 WGSL,programming,0,1,0
 Whiley,programming,0,1,0
 Wikitext,prose,2,3,0

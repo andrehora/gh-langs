@@ -173,6 +173,21 @@
       ".arc"
     ]
   },
+  "ArkTS": {
+    "type": "programming",
+    "extensions": [
+      ".ets"
+    ]
+  },
+  "ARM Assembly": {
+    "type": "programming",
+    "aliases": [
+      "armasm"
+    ],
+    "extensions": [
+      ".s"
+    ]
+  },
   "ASL": {
     "type": "programming",
     "extensions": [
@@ -263,6 +278,19 @@
       ".au3"
     ]
   },
+  "AviSynth": {
+    "type": "programming",
+    "aliases": [
+      "avisynth+",
+      "avisynthplus",
+      "avs",
+      "avsplus"
+    ],
+    "extensions": [
+      ".avs",
+      ".avsi"
+    ]
+  },
   "Awk": {
     "type": "programming",
     "extensions": [
@@ -329,6 +357,15 @@
       "mvnw.cmd"
     ]
   },
+  "BBC BASIC": {
+    "type": "programming",
+    "aliases": [
+      "bbcbasic"
+    ],
+    "extensions": [
+      ".bas"
+    ]
+  },
   "Beef": {
     "type": "programming",
     "extensions": [
@@ -340,6 +377,15 @@
     "extensions": [
       ".befunge",
       ".bf"
+    ]
+  },
+  "Bend": {
+    "type": "programming",
+    "aliases": [
+      "bend2"
+    ],
+    "extensions": [
+      ".bend"
     ]
   },
   "Berry": {
@@ -586,6 +632,12 @@
       ".mss"
     ]
   },
+  "Cedar": {
+    "type": "programming",
+    "extensions": [
+      ".cedar"
+    ]
+  },
   "Ceylon": {
     "type": "programming",
     "extensions": [
@@ -662,6 +714,17 @@
   "CLIPS": {
     "type": "programming",
     "extensions": [
+      ".clp"
+    ]
+  },
+  "CLLE": {
+    "type": "programming",
+    "aliases": [
+      "control language",
+      "ile cl"
+    ],
+    "extensions": [
+      ".clle",
       ".clp"
     ]
   },
@@ -781,6 +844,12 @@
     ],
     "extensions": [
       ".cwl"
+    ]
+  },
+  "Compact": {
+    "type": "programming",
+    "extensions": [
+      ".compact"
     ]
   },
   "Component Pascal": {
@@ -913,16 +982,40 @@
       ".das"
     ]
   },
+  "DataFlex": {
+    "type": "programming",
+    "extensions": [
+      ".pkg"
+    ]
+  },
   "DataWeave": {
     "type": "programming",
     "extensions": [
       ".dwl"
     ]
   },
+  "DAX": {
+    "type": "programming",
+    "aliases": [
+      "data analysis expressions"
+    ],
+    "extensions": [
+      ".dax"
+    ]
+  },
   "DenizenScript": {
     "type": "programming",
     "extensions": [
       ".dsc"
+    ]
+  },
+  "Device Modeling Language": {
+    "type": "programming",
+    "aliases": [
+      "DML"
+    ],
+    "extensions": [
+      ".dml"
     ]
   },
   "Dhall": {
@@ -981,7 +1074,9 @@
   "Dune": {
     "type": "programming",
     "filenames": [
-      "dune-project"
+      "dune",
+      "dune-project",
+      "dune-workspace"
     ]
   },
   "Dylan": {
@@ -1006,6 +1101,12 @@
     ],
     "filenames": [
       "Earthfile"
+    ]
+  },
+  "EasyCrypt": {
+    "type": "programming",
+    "extensions": [
+      ".ec"
     ]
   },
   "eC": {
@@ -1075,10 +1176,12 @@
       "cask",
       "eask",
       "elisp",
-      "emacs"
+      "emacs",
+      "lisp data"
     ],
     "extensions": [
       ".el",
+      ".eld",
       ".emacs",
       ".emacs.desktop"
     ],
@@ -1261,6 +1364,9 @@
   },
   "Fortran Free Form": {
     "type": "programming",
+    "aliases": [
+      "f90"
+    ],
     "extensions": [
       ".f90",
       ".f03",
@@ -1507,6 +1613,12 @@
       ".golo"
     ]
   },
+  "Goose": {
+    "type": "programming",
+    "extensions": [
+      ".goose"
+    ]
+  },
   "Gosu": {
     "type": "programming",
     "extensions": [
@@ -1624,6 +1736,12 @@
     "extensions": [
       ".q",
       ".hql"
+    ]
+  },
+  "HLASM": {
+    "type": "programming",
+    "extensions": [
+      ".asm"
     ]
   },
   "HLSL": {
@@ -2018,6 +2136,12 @@
       ".ks"
     ]
   },
+  "KerML": {
+    "type": "programming",
+    "extensions": [
+      ".kerml"
+    ]
+  },
   "KFramework": {
     "type": "programming",
     "extensions": [
@@ -2219,6 +2343,15 @@
       ".ll"
     ]
   },
+  "LLVM TableGen": {
+    "type": "programming",
+    "aliases": [
+      "tablegen"
+    ],
+    "extensions": [
+      ".td"
+    ]
+  },
   "Lobster": {
     "type": "programming",
     "extensions": [
@@ -2259,6 +2392,15 @@
       ".ls"
     ]
   },
+  "lsFusion": {
+    "type": "programming",
+    "aliases": [
+      "lsf"
+    ],
+    "extensions": [
+      ".lsf"
+    ]
+  },
   "LSL": {
     "type": "programming",
     "extensions": [
@@ -2286,6 +2428,12 @@
     "type": "programming",
     "extensions": [
       ".luau"
+    ]
+  },
+  "Lumerical Script": {
+    "type": "programming",
+    "extensions": [
+      ".lsf"
     ]
   },
   "M": {
@@ -2365,6 +2513,16 @@
       ".mao"
     ]
   },
+  "Maple": {
+    "type": "programming",
+    "aliases": [
+      "mpl"
+    ],
+    "extensions": [
+      ".maple",
+      ".mpl"
+    ]
+  },
   "Mathematical Programming System": {
     "type": "programming",
     "extensions": [
@@ -2422,10 +2580,22 @@
       "meson_options.txt"
     ]
   },
+  "METAFONT": {
+    "type": "programming",
+    "extensions": [
+      ".mf"
+    ]
+  },
   "Metal": {
     "type": "programming",
     "extensions": [
       ".metal"
+    ]
+  },
+  "MetaPost": {
+    "type": "programming",
+    "extensions": [
+      ".mp"
     ]
   },
   "MeTTa": {
@@ -2539,6 +2709,11 @@
     "type": "programming",
     "extensions": [
       ".mbt"
+    ],
+    "filenames": [
+      "moon.mod",
+      "moon.pkg",
+      "pkg.generated.mbti"
     ]
   },
   "MoonScript": {
@@ -3128,6 +3303,17 @@
       ".pkl"
     ]
   },
+  "PL/I": {
+    "type": "programming",
+    "aliases": [
+      "pl1",
+      "pli"
+    ],
+    "extensions": [
+      ".pli",
+      ".pl1"
+    ]
+  },
   "PLpgSQL": {
     "type": "programming",
     "extensions": [
@@ -3194,7 +3380,9 @@
   "Power Query": {
     "type": "programming",
     "aliases": [
-      "powerquery"
+      "powerquery",
+      "m language",
+      "m formula language"
     ],
     "extensions": [
       ".pq"
@@ -3319,6 +3507,7 @@
       ".rpy",
       ".spec",
       ".tac",
+      ".vpy",
       ".wsgi",
       ".xpy"
     ],
@@ -3749,6 +3938,7 @@
     "extensions": [
       ".scala",
       ".kojo",
+      ".mill",
       ".sbt",
       ".sc"
     ]
@@ -3901,6 +4091,18 @@
       ".sip"
     ]
   },
+  "Skip": {
+    "type": "programming",
+    "extensions": [
+      ".sk"
+    ]
+  },
+  "Skript": {
+    "type": "programming",
+    "extensions": [
+      ".sk"
+    ]
+  },
   "Slang": {
     "type": "programming",
     "extensions": [
@@ -4039,6 +4241,7 @@
     ],
     "extensions": [
       ".bzl",
+      ".MODULE.bazel",
       ".star"
     ],
     "filenames": [
@@ -4098,6 +4301,16 @@
       ".i",
       ".swg",
       ".swig"
+    ]
+  },
+  "SysML": {
+    "type": "programming",
+    "aliases": [
+      "sysmlv2",
+      "sysml2"
+    ],
+    "extensions": [
+      ".sysml"
     ]
   },
   "SystemVerilog": {
@@ -4204,19 +4417,16 @@
       ".tolk"
     ]
   },
-  "Tree-sitter Query": {
-    "type": "programming",
-    "aliases": [
-      "tsq"
-    ],
-    "extensions": [
-      ".scm"
-    ]
-  },
   "TSQL": {
     "type": "programming",
     "extensions": [
       ".sql"
+    ]
+  },
+  "TSRX": {
+    "type": "programming",
+    "extensions": [
+      ".tsrx"
     ]
   },
   "TSX": {
@@ -4274,6 +4484,12 @@
     "type": "programming",
     "extensions": [
       ".uc"
+    ]
+  },
+  "Uiua": {
+    "type": "programming",
+    "extensions": [
+      ".ua"
     ]
   },
   "Unified Parallel C": {
@@ -4376,6 +4592,12 @@
       ".verse"
     ]
   },
+  "Veryl": {
+    "type": "programming",
+    "extensions": [
+      ".veryl"
+    ]
+  },
   "VHDL": {
     "type": "programming",
     "extensions": [
@@ -4412,6 +4634,17 @@
       "gvimrc",
       "nvimrc",
       "vimrc"
+    ]
+  },
+  "Vim9 Script": {
+    "type": "programming",
+    "aliases": [
+      "vim9",
+      "vim9script"
+    ],
+    "extensions": [
+      ".vim",
+      ".vim9"
     ]
   },
   "Visual Basic .NET": {
@@ -4480,6 +4713,12 @@
     "type": "programming",
     "extensions": [
       ".webidl"
+    ]
+  },
+  "WESL": {
+    "type": "programming",
+    "extensions": [
+      ".wesl"
     ]
   },
   "WGSL": {
@@ -4774,6 +5013,16 @@
       ".htaccess",
       "apache2.conf",
       "httpd.conf"
+    ]
+  },
+  "Artistic Style Configuration": {
+    "type": "data",
+    "aliases": [
+      "astyle",
+      "astylerc"
+    ],
+    "filenames": [
+      ".astylerc"
     ]
   },
   "ASN.1": {
@@ -5122,6 +5371,12 @@
       ".edn"
     ]
   },
+  "env-spec": {
+    "type": "data",
+    "filenames": [
+      ".env.schema"
+    ]
+  },
   "FIGlet Font": {
     "type": "data",
     "aliases": [
@@ -5385,6 +5640,12 @@
       ".ical"
     ]
   },
+  "IFC": {
+    "type": "data",
+    "extensions": [
+      ".ifc"
+    ]
+  },
   "Ignore List": {
     "type": "data",
     "aliases": [
@@ -5397,15 +5658,20 @@
     ],
     "filenames": [
       ".agignore",
+      ".aiexclude",
+      ".aiignore",
       ".atomignore",
       ".babelignore",
       ".bzrignore",
       ".ckignore",
+      ".clang-format-ignore",
       ".coffeelintignore",
+      ".cursorignore",
       ".cvsignore",
       ".dockerignore",
       ".easignore",
       ".eleventyignore",
+      ".elpaignore",
       ".eslint-ignore",
       ".eslintignore",
       ".gitignore",
@@ -5413,13 +5679,24 @@
       ".markdownlintignore",
       ".nodemonignore",
       ".npmignore",
+      ".nxignore",
       ".prettierignore",
       ".rgignore",
+      ".stow-local-ignore",
       ".stylelintignore",
       ".vercelignore",
       ".vscodeignore",
       "gitignore-global",
       "gitignore_global"
+    ]
+  },
+  "Indent Profile": {
+    "type": "data",
+    "aliases": [
+      "indent"
+    ],
+    "filenames": [
+      ".indent.pro"
     ]
   },
   "INI": {
@@ -5449,9 +5726,11 @@
     ],
     "filenames": [
       ".buckconfig",
+      ".codespellrc",
       ".coveragerc",
       ".flake8",
       ".gitreview",
+      ".perlcriticrc",
       ".pylintrc",
       "HOSTS",
       "buildozer.spec",
@@ -5525,6 +5804,7 @@
       ".all-contributorsrc",
       ".arcconfig",
       ".auto-changelog",
+      ".autorc",
       ".c8rc",
       ".htmlhintrc",
       ".imgbotconfig",
@@ -5839,6 +6119,8 @@
     ],
     "filenames": [
       ".ackrc",
+      ".ert-runner",
+      ".perltidyrc",
       ".rspec",
       ".yardopts",
       "ackrc",
@@ -6124,6 +6406,17 @@
       ".star"
     ]
   },
+  "STEP": {
+    "type": "data",
+    "aliases": [
+      "iso-10303-21",
+      "p21"
+    ],
+    "extensions": [
+      ".step",
+      ".stp"
+    ]
+  },
   "STL": {
     "type": "data",
     "aliases": [
@@ -6209,6 +6502,15 @@
       "torrc"
     ]
   },
+  "Tree-sitter Query": {
+    "type": "data",
+    "aliases": [
+      "tsq"
+    ],
+    "extensions": [
+      ".scm"
+    ]
+  },
   "TSPLIB data": {
     "type": "data",
     "aliases": [
@@ -6253,7 +6555,8 @@
       ".mat",
       ".meta",
       ".prefab",
-      ".unity"
+      ".unity",
+      ".wlt"
     ]
   },
   "Valve Data Format": {
@@ -6486,6 +6789,7 @@
       ".vxml",
       ".wixproj",
       ".workflow",
+      ".wsb",
       ".wsdl",
       ".wsf",
       ".wxi",
@@ -7072,6 +7376,12 @@
       ".scss"
     ]
   },
+  "Silverstripe Templates": {
+    "type": "markup",
+    "extensions": [
+      ".ss"
+    ]
+  },
   "Slim": {
     "type": "markup",
     "extensions": [
@@ -7334,7 +7644,10 @@
     "type": "prose",
     "aliases": [
       "fundamental",
-      "plain text"
+      "indented text",
+      "plain text",
+      "paragraph indent text",
+      "parindent"
     ],
     "extensions": [
       ".txt",
