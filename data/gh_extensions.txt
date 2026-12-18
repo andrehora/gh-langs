@@ -28,6 +28,7 @@
 .9
 .Dsr
 .JSON-tmLanguage
+.MODULE.bazel
 .OutJob
 .PcbDoc
 .PrjPCB
@@ -103,7 +104,9 @@
 .auk
 .aux
 .avdl
+.avs
 .avsc
+.avsi
 .aw
 .awk
 .axaml
@@ -129,6 +132,7 @@
 .bdy
 .be
 .befunge
+.bend
 .bf
 .bi
 .bib
@@ -178,6 +182,7 @@
 .cdc
 .cdf
 .cds
+.cedar
 .ceylon
 .cfc
 .cfg
@@ -207,6 +212,7 @@
 .cljs.hl
 .cljscm
 .cljx
+.clle
 .clp
 .cls
 .clue
@@ -227,6 +233,7 @@
 .coffee.md
 .com
 .command
+.compact
 .conll
 .conllu
 .container
@@ -283,6 +290,7 @@
 .dart
 .das
 .dats
+.dax
 .db2
 .dcl
 .ddl
@@ -303,6 +311,7 @@
 .dll.config
 .dlm
 .dm
+.dml
 .do
 .dockerfile
 .dof
@@ -342,6 +351,7 @@
 .ejs
 .ejs.t
 .el
+.eld
 .eliom
 .eliomi
 .elm
@@ -363,6 +373,7 @@
 .es6
 .escript
 .esdl
+.ets
 .ex
 .exs
 .eye
@@ -466,6 +477,7 @@
 .god
 .gohtml
 .golo
+.goose
 .gotmpl
 .gp
 .gpb
@@ -555,6 +567,7 @@
 .ics
 .idc
 .idr
+.ifc
 .ig
 .ihlp
 .ijm
@@ -629,6 +642,7 @@
 .k
 .kak
 .kdl
+.kerml
 .kicad_mod
 .kicad_pcb
 .kicad_sch
@@ -691,6 +705,7 @@
 .lp
 .lpr
 .ls
+.lsf
 .lsl
 .lslp
 .lsp
@@ -714,6 +729,7 @@
 .mako
 .man
 .mao
+.maple
 .markdown
 .marko
 .mask
@@ -749,7 +765,9 @@
 .meta4
 .metal
 .metta
+.mf
 .mg
+.mill
 .minid
 .mint
 .mir
@@ -784,6 +802,7 @@
 .moon
 .mount
 .move
+.mp
 .mpl
 .mps
 .mq4
@@ -930,13 +949,16 @@
 .pike
 .pir
 .pkb
+.pkg
 .pkgproj
 .pkl
 .pks
 .pl
+.pl1
 .pl6
 .plantuml
 .plb
+.pli
 .plist
 .plot
 .pls
@@ -1153,6 +1175,7 @@
 .sip
 .sj
 .sjs
+.sk
 .sl
 .slang
 .sld
@@ -1200,11 +1223,13 @@
 .stTheme
 .stan
 .star
+.step
 .sthlp
 .stl
 .ston
 .story
 .storyboard
+.stp
 .sty
 .styl
 .sublime-build
@@ -1234,6 +1259,7 @@
 .swift
 .swig
 .syntax
+.sysml
 .t
 .tab
 .tac
@@ -1247,6 +1273,7 @@
 .tcl
 .tcl.in
 .tcsh
+.td
 .te
 .tea
 .templ
@@ -1299,6 +1326,7 @@
 .tscn
 .tsconfig.json
 .tsp
+.tsrx
 .tst
 .tsv
 .tsx
@@ -1311,6 +1339,7 @@
 .txtpb
 .txx
 .typ
+.ua
 .uc
 .udf
 .udo
@@ -1340,6 +1369,7 @@
 .veo
 .verse
 .vert
+.veryl
 .vh
 .vhd
 .vhdl
@@ -1351,11 +1381,13 @@
 .vht
 .vhw
 .vim
+.vim9
 .vimrc
 .viw
 .vmb
 .vmf
 .volt
+.vpy
 .vrx
 .vs
 .vsh
@@ -1379,6 +1411,7 @@
 .webidl
 .webmanifest
 .weechatlog
+.wesl
 .wgsl
 .whiley
 .wiki
@@ -1395,6 +1428,7 @@
 .workflow
 .wren
 .ws
+.wsb
 .wsdl
 .wsf
 .wsgi
