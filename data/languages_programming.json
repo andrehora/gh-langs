@@ -149,6 +149,19 @@
       ".arc"
     ]
   },
+  "ArkTS": {
+    "extensions": [
+      ".ets"
+    ]
+  },
+  "ARM Assembly": {
+    "aliases": [
+      "armasm"
+    ],
+    "extensions": [
+      ".s"
+    ]
+  },
   "ASL": {
     "extensions": [
       ".asl",
@@ -230,6 +243,18 @@
       ".au3"
     ]
   },
+  "AviSynth": {
+    "aliases": [
+      "avisynth+",
+      "avisynthplus",
+      "avs",
+      "avsplus"
+    ],
+    "extensions": [
+      ".avs",
+      ".avsi"
+    ]
+  },
   "Awk": {
     "extensions": [
       ".awk",
@@ -288,6 +313,14 @@
       "mvnw.cmd"
     ]
   },
+  "BBC BASIC": {
+    "aliases": [
+      "bbcbasic"
+    ],
+    "extensions": [
+      ".bas"
+    ]
+  },
   "Beef": {
     "extensions": [
       ".bf"
@@ -297,6 +330,14 @@
     "extensions": [
       ".befunge",
       ".bf"
+    ]
+  },
+  "Bend": {
+    "aliases": [
+      "bend2"
+    ],
+    "extensions": [
+      ".bend"
     ]
   },
   "Berry": {
@@ -514,6 +555,11 @@
       ".mss"
     ]
   },
+  "Cedar": {
+    "extensions": [
+      ".cedar"
+    ]
+  },
   "Ceylon": {
     "extensions": [
       ".ceylon"
@@ -578,6 +624,16 @@
   },
   "CLIPS": {
     "extensions": [
+      ".clp"
+    ]
+  },
+  "CLLE": {
+    "aliases": [
+      "control language",
+      "ile cl"
+    ],
+    "extensions": [
+      ".clle",
       ".clp"
     ]
   },
@@ -687,6 +743,11 @@
     ],
     "extensions": [
       ".cwl"
+    ]
+  },
+  "Compact": {
+    "extensions": [
+      ".compact"
     ]
   },
   "Component Pascal": {
@@ -801,14 +862,35 @@
       ".das"
     ]
   },
+  "DataFlex": {
+    "extensions": [
+      ".pkg"
+    ]
+  },
   "DataWeave": {
     "extensions": [
       ".dwl"
     ]
   },
+  "DAX": {
+    "aliases": [
+      "data analysis expressions"
+    ],
+    "extensions": [
+      ".dax"
+    ]
+  },
   "DenizenScript": {
     "extensions": [
       ".dsc"
+    ]
+  },
+  "Device Modeling Language": {
+    "aliases": [
+      "DML"
+    ],
+    "extensions": [
+      ".dml"
     ]
   },
   "Dhall": {
@@ -860,7 +942,9 @@
   },
   "Dune": {
     "filenames": [
-      "dune-project"
+      "dune",
+      "dune-project",
+      "dune-workspace"
     ]
   },
   "Dylan": {
@@ -882,6 +966,11 @@
     ],
     "filenames": [
       "Earthfile"
+    ]
+  },
+  "EasyCrypt": {
+    "extensions": [
+      ".ec"
     ]
   },
   "eC": {
@@ -940,10 +1029,12 @@
       "cask",
       "eask",
       "elisp",
-      "emacs"
+      "emacs",
+      "lisp data"
     ],
     "extensions": [
       ".el",
+      ".eld",
       ".emacs",
       ".emacs.desktop"
     ],
@@ -1105,6 +1196,9 @@
     ]
   },
   "Fortran Free Form": {
+    "aliases": [
+      "f90"
+    ],
     "extensions": [
       ".f90",
       ".f03",
@@ -1322,6 +1416,11 @@
       ".golo"
     ]
   },
+  "Goose": {
+    "extensions": [
+      ".goose"
+    ]
+  },
   "Gosu": {
     "extensions": [
       ".gs",
@@ -1425,6 +1524,11 @@
     "extensions": [
       ".q",
       ".hql"
+    ]
+  },
+  "HLASM": {
+    "extensions": [
+      ".asm"
     ]
   },
   "HLSL": {
@@ -1770,6 +1874,11 @@
       ".ks"
     ]
   },
+  "KerML": {
+    "extensions": [
+      ".kerml"
+    ]
+  },
   "KFramework": {
     "extensions": [
       ".k"
@@ -1945,6 +2054,14 @@
       ".ll"
     ]
   },
+  "LLVM TableGen": {
+    "aliases": [
+      "tablegen"
+    ],
+    "extensions": [
+      ".td"
+    ]
+  },
   "Lobster": {
     "extensions": [
       ".lobster"
@@ -1979,6 +2096,14 @@
       ".ls"
     ]
   },
+  "lsFusion": {
+    "aliases": [
+      "lsf"
+    ],
+    "extensions": [
+      ".lsf"
+    ]
+  },
   "LSL": {
     "extensions": [
       ".lsl",
@@ -2003,6 +2128,11 @@
   "Luau": {
     "extensions": [
       ".luau"
+    ]
+  },
+  "Lumerical Script": {
+    "extensions": [
+      ".lsf"
     ]
   },
   "M": {
@@ -2076,6 +2206,15 @@
       ".mao"
     ]
   },
+  "Maple": {
+    "aliases": [
+      "mpl"
+    ],
+    "extensions": [
+      ".maple",
+      ".mpl"
+    ]
+  },
   "Mathematical Programming System": {
     "extensions": [
       ".mps"
@@ -2126,9 +2265,19 @@
       "meson_options.txt"
     ]
   },
+  "METAFONT": {
+    "extensions": [
+      ".mf"
+    ]
+  },
   "Metal": {
     "extensions": [
       ".metal"
+    ]
+  },
+  "MetaPost": {
+    "extensions": [
+      ".mp"
     ]
   },
   "MeTTa": {
@@ -2225,6 +2374,11 @@
   "MoonBit": {
     "extensions": [
       ".mbt"
+    ],
+    "filenames": [
+      "moon.mod",
+      "moon.pkg",
+      "pkg.generated.mbti"
     ]
   },
   "MoonScript": {
@@ -2741,6 +2895,16 @@
       ".pkl"
     ]
   },
+  "PL/I": {
+    "aliases": [
+      "pl1",
+      "pli"
+    ],
+    "extensions": [
+      ".pli",
+      ".pl1"
+    ]
+  },
   "PLpgSQL": {
     "extensions": [
       ".pgsql",
@@ -2799,7 +2963,9 @@
   },
   "Power Query": {
     "aliases": [
-      "powerquery"
+      "powerquery",
+      "m language",
+      "m formula language"
     ],
     "extensions": [
       ".pq"
@@ -2910,6 +3076,7 @@
       ".rpy",
       ".spec",
       ".tac",
+      ".vpy",
       ".wsgi",
       ".xpy"
     ],
@@ -3296,6 +3463,7 @@
     "extensions": [
       ".scala",
       ".kojo",
+      ".mill",
       ".sbt",
       ".sc"
     ]
@@ -3436,6 +3604,16 @@
       ".sip"
     ]
   },
+  "Skip": {
+    "extensions": [
+      ".sk"
+    ]
+  },
+  "Skript": {
+    "extensions": [
+      ".sk"
+    ]
+  },
   "Slang": {
     "extensions": [
       ".slang"
@@ -3556,6 +3734,7 @@
     ],
     "extensions": [
       ".bzl",
+      ".MODULE.bazel",
       ".star"
     ],
     "filenames": [
@@ -3609,6 +3788,15 @@
       ".i",
       ".swg",
       ".swig"
+    ]
+  },
+  "SysML": {
+    "aliases": [
+      "sysmlv2",
+      "sysml2"
+    ],
+    "extensions": [
+      ".sysml"
     ]
   },
   "SystemVerilog": {
@@ -3701,17 +3889,14 @@
       ".tolk"
     ]
   },
-  "Tree-sitter Query": {
-    "aliases": [
-      "tsq"
-    ],
-    "extensions": [
-      ".scm"
-    ]
-  },
   "TSQL": {
     "extensions": [
       ".sql"
+    ]
+  },
+  "TSRX": {
+    "extensions": [
+      ".tsrx"
     ]
   },
   "TSX": {
@@ -3762,6 +3947,11 @@
   "ucode": {
     "extensions": [
       ".uc"
+    ]
+  },
+  "Uiua": {
+    "extensions": [
+      ".ua"
     ]
   },
   "Unified Parallel C": {
@@ -3851,6 +4041,11 @@
       ".verse"
     ]
   },
+  "Veryl": {
+    "extensions": [
+      ".veryl"
+    ]
+  },
   "VHDL": {
     "extensions": [
       ".vhdl",
@@ -3885,6 +4080,16 @@
       "gvimrc",
       "nvimrc",
       "vimrc"
+    ]
+  },
+  "Vim9 Script": {
+    "aliases": [
+      "vim9",
+      "vim9script"
+    ],
+    "extensions": [
+      ".vim",
+      ".vim9"
     ]
   },
   "Visual Basic .NET": {
@@ -3946,6 +4151,11 @@
   "WebIDL": {
     "extensions": [
       ".webidl"
+    ]
+  },
+  "WESL": {
+    "extensions": [
+      ".wesl"
     ]
   },
   "WGSL": {
