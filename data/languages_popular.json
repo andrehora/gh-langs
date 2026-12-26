@@ -288,6 +288,7 @@
       ".rpy",
       ".spec",
       ".tac",
+      ".vpy",
       ".wsgi",
       ".xpy"
     ],
@@ -373,6 +374,7 @@
     "extensions": [
       ".scala",
       ".kojo",
+      ".mill",
       ".sbt",
       ".sc"
     ]
