@@ -437,6 +437,11 @@
       ".scss"
     ]
   },
+  "Silverstripe Templates": {
+    "extensions": [
+      ".ss"
+    ]
+  },
   "Slim": {
     "extensions": [
       ".slim"
